@@ -47,3 +47,9 @@
   from = "/deep-reads/www-inthekitchen-is-deep-reads-chili-piper"
   to = "/deep-reads/chili-piper/"
   status = 301
+
+# The category-leadership article was folded into this Deep Read.
+[[redirects]]
+  from = "/articles/category-leadership"
+  to = "/deep-reads/the-elephant-in-the-room/"
+  status = 301
