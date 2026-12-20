@@ -2223,11 +2223,7 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
   }
 
   .positioning-process-heading > span {
-    display: block;
-  }
-
-  .positioning-process-heading > span + span {
-    margin-top: 0.35em;
+    display: inline;
   }
 
   .positioning-process-timeline {
