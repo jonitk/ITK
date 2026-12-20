@@ -158,6 +158,44 @@ a:focus-visible {
   margin-top: 2rem;
 }
 
+/* Client logos under the tags: four columns of evenly sized tiles. */
+.positioning-clients-logos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 12.875rem));
+  justify-content: space-between;
+  row-gap: 2.2rem;
+  width: min(100%, 70.0625rem);
+  margin: clamp(6rem, 16vw, 14.5rem) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.positioning-clients-logos li {
+  margin: 0;
+}
+
+.positioning-clients-logos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 991px) {
+  .positioning-clients-logos {
+    grid-template-columns: repeat(3, minmax(0, 12.875rem));
+    row-gap: 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .positioning-clients-logos {
+    grid-template-columns: repeat(2, minmax(0, 12.875rem));
+    justify-content: space-around;
+    row-gap: 1rem;
+    margin-top: 4.5rem;
+  }
+}
+
 /* Tags sit directly under the headline (no intro label between them). */
 .positioning-clients-heading + .positioning-clients-tags {
   margin-top: clamp(2.75rem, 6vw, 4.5rem);
