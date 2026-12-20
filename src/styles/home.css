@@ -158,6 +158,11 @@ a:focus-visible {
   margin-top: 2rem;
 }
 
+/* Tags sit directly under the headline (no intro label between them). */
+.positioning-clients-heading + .positioning-clients-tags {
+  margin-top: clamp(2.75rem, 6vw, 4.5rem);
+}
+
 .positioning-clients-tags-row {
   display: flex;
   flex-wrap: nowrap;
