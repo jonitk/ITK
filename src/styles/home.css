@@ -45,6 +45,8 @@ a:focus-visible {
 
 .page-wrapper .faq-sticky-column h2 {
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(48px, 4.85vw, 62px);
   font-weight: 300 !important;
   line-height: clamp(50px, 5vw, 64px);
@@ -87,6 +89,8 @@ a:focus-visible {
 .page-wrapper h1,
 .page-wrapper h2 {
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-synthesis: none;
   font-weight: var(--type-serif-weight-light) !important;
 }
@@ -124,6 +128,8 @@ a:focus-visible {
   max-width: 100%;
   margin: 0 auto;
   font-family: Fraunces, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(3rem, 3.75vw, 4rem);
   font-style: normal;
   font-weight: 300 !important;
@@ -359,6 +365,8 @@ a:focus-visible {
 .page-wrapper .four-cs-headlines h2 {
   margin: 0;
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(40px, 2.82vw, 48px);
   font-weight: 300 !important;
   line-height: 1.02;
@@ -512,6 +520,8 @@ a:focus-visible {
 .page-wrapper .four-cs-item h3 {
   margin: 0;
   font-family: Fraunces, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: 36px;
   font-style: normal;
   font-weight: 300 !important;
@@ -706,6 +716,8 @@ a:focus-visible {
 .page-wrapper .decision-book-copy h2 {
   margin: 0;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(4rem, 5.85vw, 5.25rem);
   font-weight: 300 !important;
   line-height: 0.96;
@@ -843,6 +855,8 @@ a:focus-visible {
 .page-wrapper .positioning-decisions-headlines h2 {
   margin: 0;
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: min(2.742vw, 40px);
   font-weight: 300 !important;
   line-height: 1.05;
@@ -947,6 +961,8 @@ a:focus-visible {
   width: min(100%, 70rem);
   margin: 0;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(2.75rem, 3.55vw, 3.5rem);
   font-weight: 300 !important;
   line-height: 1.18;
@@ -1099,6 +1115,8 @@ a:focus-visible {
 .page-wrapper .founder-profile-detail h3 {
   margin: 0;
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-style: normal;
   font-weight: 300 !important;
   line-height: 0.98;
@@ -1223,6 +1241,8 @@ a:focus-visible {
   margin: 0;
   color: inherit;
   font-family: Fraunces, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: 64px;
   font-weight: 300 !important;
   line-height: 0.92;
@@ -1296,6 +1316,8 @@ a:focus-visible {
   max-width: 100%;
   margin: 0;
   font-family: Fraunces, Arial, sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(2.5rem, 3.45vw, 3.5rem);
   font-weight: 300 !important;
   line-height: 0.94;
@@ -1408,6 +1430,8 @@ a:focus-visible {
 .home-hero-section .h1-home-hero {
   max-width: 13ch;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: var(--type-hero-size);
   font-weight: 300;
   line-height: 0.86;

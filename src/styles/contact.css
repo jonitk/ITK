@@ -144,6 +144,8 @@ html {
   margin: 0 0 3rem;
   color: #fff;
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(4rem, 5vw, 4.5rem);
   font-weight: var(--type-serif-weight-light);
   line-height: 0.9;
@@ -176,6 +178,8 @@ html {
 
 .contact-page .faq-section h2 {
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(48px, 4.85vw, 62px);
   font-weight: 300 !important;
   line-height: clamp(50px, 5vw, 64px);

@@ -30,6 +30,8 @@
   max-width: 14ch;
   margin: 0;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(4rem, 8vw, 8.75rem);
   font-weight: 300;
   line-height: 0.92;
@@ -97,6 +99,8 @@
   max-width: 34ch;
   margin: 0;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(1.625rem, 2.65vw, 2.625rem);
   font-weight: 300;
   line-height: 1.06;
@@ -135,6 +139,8 @@
 .deep-read-body h4 {
   margin: 2.2em 0 0.7em;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-weight: 300;
   line-height: 1.02;
   letter-spacing: -0.035em;
@@ -155,6 +161,8 @@
   background: #1a1a1a;
   color: #fff;
   font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(1.125rem, 1.5vw, 1.625rem);
   font-weight: 300;
   line-height: 1.2;
