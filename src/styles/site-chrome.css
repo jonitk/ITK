@@ -48,6 +48,8 @@ a:focus-visible,
 .section.faq-section { background: #fdfcfa; color: #222; }
 .faq-section h2 {
   font-family: Fraunces, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   font-size: clamp(48px, 4.85vw, 62px);
   font-weight: 300 !important;
   line-height: clamp(50px, 5vw, 64px);

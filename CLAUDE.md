@@ -28,5 +28,7 @@ Read README.md for where everything lives.
   and commit the new `public/og/*.png`.
 - Booking link: TidyCal (`BOOKING_URL` in `src/lib/site.ts`). Don't use Calendly.
 - Changing a URL means adding a 301 in `netlify.toml`.
-- `/articles/category-leadership/` is a placeholder Jon is rewriting; it's
-  `noindex` until he publishes it.
+- The homepage's four Cs story section and the `/articles/category-leadership/`
+  page were cut in Dec 2026 (the argument lives in the Elephant In The Room
+  Deep Read). The decision-book section is off the homepage until the book is
+  finished; its component is kept in `src/components/home/DecisionBook.astro`.

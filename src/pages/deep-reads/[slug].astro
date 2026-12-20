@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import Nav from '../../components/Nav.astro';
 import Faq from '../../components/Faq.astro';
 import Footer from '../../components/Footer.astro';
+import NewsletterSignup from '../../components/NewsletterSignup.astro';
 import SiteScripts from '../../components/SiteScripts.astro';
 import '../../styles/site-chrome.css';
 import { absolute, breadcrumbs, refs } from '../../lib/site';
@@ -97,6 +98,12 @@ const schema = [
       <article class="deep-read-article">
         <div class="deep-read-body"><Content /></div>
       </article>
+
+      <section class="deep-read-signup" aria-label="Newsletter signup">
+        <div class="deep-read-signup-card">
+          <NewsletterSignup />
+        </div>
+      </section>
 
       <section class="deep-read-more">
         <a href="/deep-reads/">

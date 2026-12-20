@@ -29,10 +29,9 @@ SECONDARY = (98, 95, 90)  # --secondary-copy #625F5A
 
 # Pages that aren't Deep Reads: name -> (kicker, title)
 PAGES = {
-    'home': ('', 'Own the positioning that scales everything.'),
-    'contact': ('', 'Let’s talk about your positioning.'),
+    'home': ('', 'The B2B positioning consultancy built for hard problems'),
+    'contact': ('', 'Let’s talk about your positioning'),
     'deep-reads': ('Deep Reads', 'Go a little deeper. If you dare.'),
-    'category-leadership': ('', 'You don’t create category leadership by being a little bit better.'),
 }
 
 

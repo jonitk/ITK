@@ -1,0 +1,76 @@
+---
+// Privacy policy, carried over word for word from the previous site.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import SiteScripts from '../components/SiteScripts.astro';
+import { EMAIL, breadcrumbs } from '../lib/site';
+import '../styles/site-chrome.css';
+
+const schema = [breadcrumbs([['Home', '/'], ['Privacy Policy', '/privacy/']])];
+---
+
+<BaseLayout
+  title="Privacy Policy | In The Kitchen"
+  description="How In The Kitchen handles the information you share through this site."
+  bodyClass="body-new privacy-page"
+  image="/og/home.png"
+  schema={schema}
+>
+  <div class="page-wrapper">
+    <Nav />
+    <main class="privacy-main">
+      <h1>Privacy Policy</h1>
+      <p>
+        We respect your privacy. When you sign up through our forms, we collect the information
+        you provide (such as your name and email address) for the purpose of delivering content
+        and communications from In The Kitchen.
+      </p>
+      <p>
+        We do not sell your personal data. We may use trusted third-party tools to store and
+        process information on our behalf.
+      </p>
+      <p>
+        If you have questions about how your data is handled, contact us at
+        <a href={`mailto:${EMAIL}`}>{EMAIL}</a>.
+      </p>
+    </main>
+    <Footer />
+  </div>
+
+  <SiteScripts />
+</BaseLayout>
+
+<style>
+  .privacy-main {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: clamp(10rem, 14vw, 13rem) 1.5rem clamp(6rem, 10vw, 9rem);
+    color: #1a1a1a;
+  }
+
+  .privacy-main h1 {
+    margin: 0 0 2.5rem;
+    font-family: Fraunces, Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-size: clamp(3rem, 5vw, 4.5rem);
+    font-weight: 300;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    font-synthesis: none;
+  }
+
+  .privacy-main p {
+    margin: 0 0 1.5rem;
+    font-family: Dmsans, Arial, sans-serif;
+    font-size: clamp(1.08rem, 1.25vw, 1.2rem);
+    font-weight: 300;
+    line-height: 1.72;
+  }
+
+  .privacy-main a {
+    color: inherit;
+    text-underline-offset: 0.18em;
+  }
+</style>
