@@ -5,7 +5,7 @@ export const faqs = [
   {
     question: "How much does it cost to work with In The Kitchen?",
     answer:
-      "Minimums start at $25,000. Add-ons like deeper qualitative research or travel-intensive live working sessions can add to the cost. Combined brand and positioning processes start at $60,000.",
+      "Minimums start at $25,000. Add-ons like deeper qualitative research or travel-intensive live working sessions can add to the cost.",
   },
   {
     question: "We’re early stage. Are we a fit?",
@@ -46,10 +46,5 @@ export const faqs = [
     question: "Do you have references?",
     answer:
       "Yes, many. Just ask.",
-  },
-  {
-    question: "How do you get brand work done?",
-    answer:
-      "We maintain a list of the strongest, most active independent creatives in B2B technology, and curate the right creative team for every creative project. This gives us access to the best talent without the overhead of an agency.",
   },
 ];
