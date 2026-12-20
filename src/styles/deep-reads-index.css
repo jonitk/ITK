@@ -37,7 +37,7 @@
   font-synthesis: none;
 }
 
-.deep-reads-index-hero-inner > p:last-child {
+.deep-reads-index-hero-inner > p {
   max-width: 38rem;
   margin: 1.75rem 0 0;
   font: 300 clamp(1rem, 1.2vw, 1.25rem)/1.45 Dmsans, Arial, sans-serif;
@@ -149,7 +149,7 @@
   .deep-reads-index-main { padding-top: 5rem; }
   .deep-reads-index-hero-inner { min-height: 0; padding-top: 4.5rem; padding-bottom: 4rem; }
   .deep-reads-index-hero h1 { font-size: clamp(2.75rem, 13vw, 4.25rem); }
-  .deep-reads-index-hero-inner > p:last-child { margin-top: 1.5rem; }
+  .deep-reads-index-hero-inner > p { margin-top: 1.5rem; }
   .deep-reads-index-list { padding-top: 4rem; padding-bottom: 4rem; }
   .deep-reads-card-grid { grid-template-columns: 1fr; }
   .deep-reads-card-copy { min-height: 0; }
