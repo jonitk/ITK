@@ -1,6 +1,6 @@
 ---
 import GlobalEmbeds from '../components/GlobalEmbeds.astro';
-import { SITE_NAME, absolute, organization, person, website } from '../lib/site';
+import { AHREFS_ANALYTICS_KEY, SITE_NAME, absolute, organization, person, website } from '../lib/site';
 import '../styles/directional-navigation.css';
 
 interface Props {
@@ -31,6 +31,10 @@ const {
   schema = [],
   published,
 } = Astro.props;
+
+// Count visits on the live site only, not on previews or local builds.
+// Netlify sets CONTEXT to "production" when it builds the live site.
+const trackVisits = process.env.CONTEXT === 'production';
 
 const canonical = absolute(Astro.url.pathname);
 const imageUrl = absolute(image);
@@ -73,6 +77,9 @@ const jsonLd = {
     <link rel="icon" href="/assets/favicon-small.png" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="Site summary for AI assistants" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+    {trackVisits && (
+      <script is:inline async src="https://analytics.ahrefs.com/analytics.js" data-key={AHREFS_ANALYTICS_KEY}></script>
+    )}
     <slot name="head" />
   </head>
   <body class={bodyClass}>

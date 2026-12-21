@@ -8,6 +8,10 @@ export const EMAIL = 'jon@inthekitchen.is';
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/jonitkin/';
 export const NEWSLETTER_URL = 'https://reads.inthekitchen.is/';
 
+// Visitor analytics (Ahrefs Web Analytics, cookieless). This key is public by
+// design: it only tells Ahrefs which project a visit belongs to.
+export const AHREFS_ANALYTICS_KEY = 'EkCvJbjLpou4f7dP7w8h+g';
+
 export const ORGANIZATION_DESCRIPTION =
   'In The Kitchen is the B2B positioning consultancy built for hard problems. We help founders and executives land the positioning decisions everything else depends on, then hit the market with more force than ever.';
 
