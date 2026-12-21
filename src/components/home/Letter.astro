@@ -1,6 +1,7 @@
 ---
-// Homepage opener: Jon's letter to the visitor, shown as a sheet of paper
-// inside the yellow folder. The rest of the homepage continues below it.
+// Homepage opener: the yellow folder stretched tall, with Jon's letter as a
+// sheet of paper lying on top of it. The site's real hero sits below the
+// letter, on the same folder, and the rest of the homepage follows.
 // Wording is Jon's; keep it exactly.
 import { EMAIL } from '../../lib/site';
 ---
@@ -16,9 +17,9 @@ import { EMAIL } from '../../lib/site';
 
   <div class="home-letter-wrap">
     <article class="home-letter">
-      <h1 class="home-letter-head">In The Kitchen · The B2B positioning consultancy built for hard problems</h1>
+      <p class="home-letter-head">In The Kitchen</p>
 
-      <p class="home-letter-greeting h1-home-hero">
+      <p class="home-letter-greeting">
         <span>Well, hello.</span>
         <span>Thanks for visiting.</span>
       </p>
@@ -68,9 +69,29 @@ import { EMAIL } from '../../lib/site';
           <a class="arrow-button w-inline-block" href="/contact-us/" btn-size="" btn-mode="dark">
             <div>Book a call now</div>
           </a>
-          <a class="home-letter-enter" href="#clients">Enter full site <span aria-hidden="true">↓</span></a>
+          <a class="home-letter-enter" href="#site">Enter full site <span aria-hidden="true">↓</span></a>
         </div>
       </aside>
     </article>
+  </div>
+
+  <div id="site" class="container grid home-letter-hero">
+    <div class="column max-width-980">
+      <h1 class="h1-home-hero font-weight-300" aria-label="The B2B positioning consultancy built for hard problems">
+        <span>The B2B positioning</span>
+        <span>consultancy built for</span>
+        <span>hard problems</span>
+      </h1>
+    </div>
+  </div>
+  <div class="container grid grid-24-gap">
+    <div class="column max-width-490">
+      <p class="paragraph-s line-height-150 letter-spacing-0 text-wrap-balance">We help founders and executives land the positioning decisions everything else depends on, then hit the market with more force than ever.</p>
+    </div>
+    <div>
+      <a class="arrow-button w-inline-block" href="/contact-us/" btn-size="" btn-mode="dark">
+        <div>Book a call</div>
+      </a>
+    </div>
   </div>
 </section>

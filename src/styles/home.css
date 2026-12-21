@@ -2493,12 +2493,12 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
 }
 
 /* ---------------------------------------------------------------------------
-   Homepage letter: a sheet of paper inside the yellow folder.
+   Homepage letter: the yellow folder stretched tall, a sheet of paper lying
+   on top of it, and the site's real hero below the paper.
    --------------------------------------------------------------------------- */
 .section.home-letter-section {
   min-height: 0;
   padding-top: clamp(8.5rem, 11vw, 11.5rem);
-  padding-bottom: clamp(3rem, 6vw, 6rem);
   align-items: stretch;
 }
 
@@ -2509,16 +2509,16 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
 
 .home-letter {
   box-sizing: border-box;
-  width: min(100%, 47rem);
+  width: min(100%, 58rem);
   margin: 0 auto;
-  padding: clamp(1.75rem, 5vw, 4.5rem) clamp(1.5rem, 5.5vw, 5rem) clamp(2rem, 5vw, 4rem);
+  padding: clamp(1.75rem, 5.5vw, 5rem) clamp(1.5rem, 7vw, 6.5rem) clamp(2rem, 5vw, 4.5rem);
   border-radius: 0.375rem;
   background: #fdfcfa;
   color: #1a1a1a;
   box-shadow: 0 1px 1px rgba(26, 26, 26, 0.06), 0 18px 40px -18px rgba(26, 26, 26, 0.28);
 }
 
-.page-wrapper .home-letter-head {
+.home-letter-head {
   margin: 0 0 clamp(2rem, 4vw, 3.25rem);
   padding-bottom: 1rem;
   border-bottom: 1px solid rgba(26, 26, 26, 0.16);
@@ -2530,18 +2530,26 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
   color: #625f5a;
 }
 
-.home-hero-section .home-letter-greeting.h1-home-hero {
-  max-width: none;
+.home-letter-greeting {
   margin: 0 0 clamp(1.75rem, 3vw, 2.5rem);
-  font-size: clamp(2.5rem, 4.6vw, 4.25rem);
+  font-family: Fraunces, Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: clamp(2.5rem, 4.8vw, 4.5rem);
+  font-weight: 300;
   line-height: 0.98;
   letter-spacing: -0.02em;
+  font-synthesis: none;
+}
+
+.home-letter-greeting > span {
+  display: block;
 }
 
 .home-letter-body p {
   margin: 0 0 1.15em;
   font-family: Dmsans, Arial, sans-serif;
-  font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+  font-size: clamp(1.0625rem, 1.35vw, 1.3125rem);
   font-weight: 300;
   line-height: 1.6;
   letter-spacing: 0;
@@ -2552,7 +2560,7 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
   font-family: Fraunces, Georgia, serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-size: clamp(1.625rem, 2.6vw, 2.375rem);
+  font-size: clamp(1.625rem, 2.8vw, 2.625rem);
   font-weight: 300;
   line-height: 1.12;
   letter-spacing: -0.015em;
@@ -2633,8 +2641,10 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
   padding-bottom: 0.1em;
 }
 
-#clients {
-  scroll-margin-top: 5rem;
+/* The real hero, below the paper. */
+.home-hero-section > .container.grid.home-letter-hero {
+  margin-top: clamp(5rem, 11vw, 10rem);
+  scroll-margin-top: 7rem;
 }
 
 @media (max-width: 767px) {
