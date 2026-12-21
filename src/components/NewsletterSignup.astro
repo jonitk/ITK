@@ -12,7 +12,8 @@ const { label = 'Get Deep Reads by email' } = Astro.props;
 const action = new URL('subscribe', NEWSLETTER_URL).href;
 ---
 
-<form class="newsletter-signup" action={action} method="get" target="_blank">
+<!-- The AhrefsAnalytics-event class counts each submission as a "signup" in analytics. -->
+<form class="newsletter-signup AhrefsAnalytics-event-signup" action={action} method="get" target="_blank">
   <label class="newsletter-signup-label" for="newsletter-signup-email">{label}</label>
   <div class="newsletter-signup-row">
     <input
