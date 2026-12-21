@@ -9,6 +9,13 @@
   transition: opacity 180ms ease-out;
 }
 
+/* At the very top of the homepage the bar is part of the page, so the logo
+   stays on the yellow tab and scrolls away with it. Once it has scrolled off
+   it becomes the usual fixed bar that hides and reappears. */
+.navbar-new.is-scroll-top:not(.is-away-from-hero) {
+  position: absolute;
+}
+
 .navbar-new.is-scroll-hidden {
   transform: translate3d(0, calc(-100% - 0.5rem), 0);
 }

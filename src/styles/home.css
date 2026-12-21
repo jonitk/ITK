@@ -2421,15 +2421,11 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
 }
 
 @media (max-width: 479px) {
-  .navbar-new .brand-new {
-    width: 60%;
-    height: 11vw;
-    margin-left: 0;
-    justify-content: flex-start;
-  }
-
+  /* On phones the logo box keeps the same size and position as the yellow tab
+     behind it (set above), so the logo sits centred on the tab. Only the logo
+     itself is made a little smaller, to fit the tab's flat top. */
   .navbar-new .brand-new-inner {
-    width: 56%;
+    width: 9.5rem;
     height: auto;
     aspect-ratio: 8 / 1;
   }
