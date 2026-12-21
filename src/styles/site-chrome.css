@@ -69,8 +69,7 @@ a:focus-visible,
   .menu-button-new.w--open .burger-line._3 { transform: translate3d(0, -0.6875rem, 0) rotate(45deg) !important; }
 }
 @media (max-width: 479px) {
-  .navbar-new .brand-new { width: 60%; height: 11vw; margin-left: 0; justify-content: flex-start; }
-  .navbar-new .brand-new-inner { width: 56%; height: auto; aspect-ratio: 8 / 1; }
+  .navbar-new .brand-new-inner { width: 9.5rem; height: auto; aspect-ratio: 8 / 1; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

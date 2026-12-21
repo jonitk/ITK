@@ -17,9 +17,23 @@ export const initDirectionalNavigation = () => {
   const setState = (state) => {
     if (state === currentState) return;
 
+    // At the top of the homepage the bar scrolls away with the page (see
+    // .is-scroll-top in the stylesheet), so by the time it is hidden it is
+    // already off screen. Skip the slide-up animation for that one change,
+    // or the bar would flash back at the top of the screen and slide away.
+    const leavingTop = currentState === 'top' && state === 'hidden';
+
+    if (leavingTop) navbar.style.transition = 'none';
+
     currentState = state;
+    navbar.classList.toggle('is-scroll-top', state === 'top');
     navbar.classList.toggle('is-scroll-hidden', state === 'hidden');
     navbar.classList.toggle('is-scroll-revealed', state === 'revealed');
+
+    if (leavingTop) {
+      void navbar.offsetHeight;
+      navbar.style.transition = '';
+    }
   };
 
   const menuIsOpen = () => menuButton?.getAttribute('aria-expanded') === 'true';
@@ -48,7 +62,9 @@ export const initDirectionalNavigation = () => {
 
       if (self.direction > 0 && scrollPosition > navbar.offsetHeight) {
         setState('hidden');
-      } else if (self.direction < 0) {
+      } else if (self.direction < 0 && currentState !== 'top') {
+        // A small upward wobble while still leaving the top should not pop the
+        // solid bar in; only reveal it once the bar has been hidden.
         setState('revealed');
       }
     },
