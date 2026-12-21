@@ -2721,6 +2721,8 @@ html.hero-motion-pending .home-hero-section .h1-home-hero {
   .home-letter-sign,
   .home-letter-ps {
     break-inside: avoid;
+  }
+}
 
 @media (min-width: 480px) and (max-width: 767px) {
   .investor-portcos-grid {
