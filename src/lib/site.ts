@@ -9,7 +9,7 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/in/jonitkin/';
 export const NEWSLETTER_URL = 'https://reads.inthekitchen.is/';
 
 export const ORGANIZATION_DESCRIPTION =
-  'In The Kitchen is a positioning consultancy designed to help B2B technology leaders land the decisions and ideas that create authentic category leadership.';
+  'In The Kitchen is the B2B positioning consultancy built for hard problems. We help founders and executives land the positioning decisions everything else depends on, then hit the market with more force than ever.';
 
 const ORG_ID = `${SITE_URL}/#organization`;
 const PERSON_ID = `${SITE_URL}/#jon-itkin`;
