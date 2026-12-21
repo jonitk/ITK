@@ -7,12 +7,9 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Always serve the www version of the site.
-[[redirects]]
-  from = "https://inthekitchen.is/*"
-  to = "https://www.inthekitchen.is/:splat"
-  status = 301
-  force = true
+# Which address is the main one (www or not) is set in Netlify under
+# Domain management > primary domain. Netlify forwards the other one itself,
+# so there is no redirect for it here (a second one would cause a loop).
 
 # Pages retired in the move off Webflow. Each one points visitors
 # (and search engines) to the closest page that still exists.
