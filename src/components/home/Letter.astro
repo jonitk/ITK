@@ -1,0 +1,76 @@
+---
+// Homepage opener: Jon's letter to the visitor, shown as a sheet of paper
+// inside the yellow folder. The rest of the homepage continues below it.
+// Wording is Jon's; keep it exactly.
+import { EMAIL } from '../../lib/site';
+---
+
+<section class="section home-hero-section home-letter-section">
+  <div class="home-hero-absolute-nav-bg">
+    <div class="container">
+      <div class="brand-new">
+        <img src="/assets/hero-yellow-tab.svg" loading="eager" fetchpriority="high" alt="" class="contain-image" />
+      </div>
+    </div>
+  </div>
+
+  <div class="home-letter-wrap">
+    <article class="home-letter">
+      <h1 class="home-letter-head">In The Kitchen · The B2B positioning consultancy built for hard problems</h1>
+
+      <p class="home-letter-greeting h1-home-hero">
+        <span>Well, hello.</span>
+        <span>Thanks for visiting.</span>
+      </p>
+
+      <div class="home-letter-body">
+        <p>You’re thinking about positioning, which in 2027 makes you a certain kind of person.</p>
+        <p>You know the road ahead is hard, but you’re still taking it.</p>
+        <p>People who do easy things find other work when things get hard. Not you.</p>
+
+        <p class="home-letter-line">Everything that we know is in question right now.</p>
+
+        <p>What technology is and who uses it. How markets work and who has the right to win them. Maybe that’s terrifying, maybe it’s exhilarating. It won’t be boring. And it will not be a repeat of the past.</p>
+        <p>Which is probably why you’re on this website and not another one.</p>
+        <p>You can find any number of positioning experts who profess to know all there is about the field. (Including our mutual friends, Claude and ChatGPT.)</p>
+        <p>These fine minds know all the frameworks and the playbooks, and they have answers! But all of it is built on greatest hits from the past.</p>
+
+        <p class="home-letter-line">Now is not a good time to bet your company on recycled ideas from simpler times.</p>
+
+        <p>It is a good time to put all your faculties to work. Critical thinking, creativity, ingenuity, craft, strategy.</p>
+        <p>And that, my friend, is what we’ll do together.</p>
+        <p>We are going to work from first principles.</p>
+        <p>We will answer the simplest, most fundamental, and most difficult questions about what your product is, who it’s for, why it’s different, and what makes it great.</p>
+        <p>To answer these questions, we’re not just going to use intelligence. We’re going to work from a beginner’s mind, with joy, instinct, and just a little bit of magic.</p>
+
+        <p class="home-letter-line">If positioning is just a stack of inputs that adds up to an output, give it to the bots.</p>
+
+        <p>Hell, give it to a graphing calculator.</p>
+        <p>You cannot get exceptional results by doing the same thing the same way as everyone else. So you’re going to give your buyer something different, that they really want. You’re not just going to sell a product. You’re going to market your perspective.</p>
+        <p>Along the way, you are going to work through hard decisions. You are going to bring your team together.</p>
+        <p>And then you’re going to execute.</p>
+        <p>Because In The Kitchen won’t just help you think through your positioning. We’ll help you take a position.</p>
+      </div>
+
+      <footer class="home-letter-sign">
+        <img src="/assets/jon-itkin-byline.png" alt="" width="56" height="56" />
+        <p>
+          <span class="home-letter-name">Jon Itkin</span>
+          <span>Founder, In The Kitchen</span>
+          <a href={`mailto:${EMAIL}`}>Write back: {EMAIL}</a>
+        </p>
+      </footer>
+
+      <aside class="home-letter-ps">
+        <p>Here’s a funny thing. Our weird, subjective, non-frameworked way of working is in high demand.</p>
+        <p>We are booking projects into Q2 2027. So if you want our help, raise your hand.</p>
+        <div class="home-letter-actions">
+          <a class="arrow-button w-inline-block" href="/contact-us/" btn-size="" btn-mode="dark">
+            <div>Book a call now</div>
+          </a>
+          <a class="home-letter-enter" href="#clients">Enter full site <span aria-hidden="true">↓</span></a>
+        </div>
+      </aside>
+    </article>
+  </div>
+</section>
